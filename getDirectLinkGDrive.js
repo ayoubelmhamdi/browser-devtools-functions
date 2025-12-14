@@ -1,0 +1,1 @@
+javascript:(function(){const f=document.getElementById('download-form');if(!f){alert('Form not found!');return;}const p=new URLSearchParams(new FormData(f));const l=f.action+'?'+p.toString();console.log(l);})();
